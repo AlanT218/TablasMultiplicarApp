@@ -2,15 +2,8 @@
 {
     partial class Practica
     {
-        /// <summary>
-        /// Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer components = null;
 
-        /// <summary>
-        /// Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
@@ -20,119 +13,124 @@
             base.Dispose(disposing);
         }
 
-        #region Windows Form Designer generated code
-
-        /// <summary>
-        /// Required method for Designer support - do not modify
-        /// the contents of this method with the code editor.
-        /// </summary>
-        private void InitializeComponent()
-        {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Practica));
-            btnVolver = new Button();
-            lblOperacion = new Label();
-            txtRespuesta = new TextBox();
-            btnVerificar = new Button();
-            btnNueva = new Button();
-            lblResultado = new Label();
-            SuspendLayout();
-            // 
-            // btnVolver
-            // 
-            btnVolver.BackColor = Color.Tomato;
-            btnVolver.Font = new Font("Verdana", 13.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnVolver.Location = new Point(905, 415);
-            btnVolver.Name = "btnVolver";
-            btnVolver.Size = new Size(139, 57);
-            btnVolver.TabIndex = 0;
-            btnVolver.Text = "Volver";
-            btnVolver.UseVisualStyleBackColor = false;
-            btnVolver.UseWaitCursor = true;
-            btnVolver.Click += btnVolver_Click_1;
-            // 
-            // lblOperacion
-            // 
-            lblOperacion.AutoSize = true;
-            lblOperacion.Font = new Font("Verdana", 36F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            lblOperacion.Location = new Point(148, 139);
-            lblOperacion.Name = "lblOperacion";
-            lblOperacion.Size = new Size(588, 73);
-            lblOperacion.TabIndex = 1;
-            lblOperacion.Text = "¿Cuánto es 3 × 7?";
-            lblOperacion.UseWaitCursor = true;
-            // 
-            // txtRespuesta
-            // 
-            txtRespuesta.Location = new Point(742, 181);
-            txtRespuesta.Name = "txtRespuesta";
-            txtRespuesta.Size = new Size(60, 27);
-            txtRespuesta.TabIndex = 2;
-            txtRespuesta.UseWaitCursor = true;
-            // 
-            // btnVerificar
-            // 
-            btnVerificar.BackColor = Color.FromArgb(0, 192, 0);
-            btnVerificar.Location = new Point(190, 256);
-            btnVerificar.Name = "btnVerificar";
-            btnVerificar.Size = new Size(131, 67);
-            btnVerificar.TabIndex = 3;
-            btnVerificar.Text = "Verificar";
-            btnVerificar.UseVisualStyleBackColor = false;
-            btnVerificar.UseWaitCursor = true;
-            btnVerificar.Click += btnVerificar_Click;
-            // 
-            // btnNueva
-            // 
-            btnNueva.BackColor = Color.Yellow;
-            btnNueva.Location = new Point(345, 256);
-            btnNueva.Name = "btnNueva";
-            btnNueva.Size = new Size(149, 67);
-            btnNueva.TabIndex = 4;
-            btnNueva.Text = "Nueva Pregunta";
-            btnNueva.UseVisualStyleBackColor = false;
-            btnNueva.UseWaitCursor = true;
-            btnNueva.Click += btnNueva_Click;
-            // 
-            // lblResultado
-            // 
-            lblResultado.AutoSize = true;
-            lblResultado.Location = new Point(851, 181);
-            lblResultado.Name = "lblResultado";
-            lblResultado.Size = new Size(36, 20);
-            lblResultado.TabIndex = 5;
-            lblResultado.Text = "N/A";
-            lblResultado.UseWaitCursor = true;
-            // 
-            // Practica
-            // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
-            AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.PeachPuff;
-            ClientSize = new Size(1182, 553);
-            Controls.Add(lblResultado);
-            Controls.Add(btnNueva);
-            Controls.Add(btnVerificar);
-            Controls.Add(txtRespuesta);
-            Controls.Add(lblOperacion);
-            Controls.Add(btnVolver);
-            FormBorderStyle = FormBorderStyle.FixedSingle;
-            Icon = (Icon)resources.GetObject("$this.Icon");
-            MaximizeBox = false;
-            Name = "Practica";
-            StartPosition = FormStartPosition.CenterScreen;
-            Text = "Practica de multiplicaciones";
-            UseWaitCursor = true;
-            ResumeLayout(false);
-            PerformLayout();
-        }
-
-        #endregion
-
         private Button btnVolver;
         private Label lblOperacion;
         private TextBox txtRespuesta;
         private Button btnVerificar;
         private Button btnNueva;
         private Label lblResultado;
+        private PictureBox picResultado;
+
+        private void InitializeComponent()
+        {
+            btnVolver = new Button();
+            lblOperacion = new Label();
+            txtRespuesta = new TextBox();
+            btnVerificar = new Button();
+            btnNueva = new Button();
+            lblResultado = new Label();
+            picResultado = new PictureBox();
+            ((System.ComponentModel.ISupportInitialize)picResultado).BeginInit();
+            SuspendLayout();
+            // 
+            // btnVolver
+            // 
+            btnVolver.BackColor = Color.Tomato;
+            btnVolver.Location = new Point(642, 310);
+            btnVolver.Margin = new Padding(3, 2, 3, 2);
+            btnVolver.Name = "btnVolver";
+            btnVolver.Size = new Size(131, 38);
+            btnVolver.TabIndex = 4;
+            btnVolver.Text = "Volver";
+            btnVolver.UseVisualStyleBackColor = false;
+            btnVolver.Click += btnVolver_Click_1;
+            // 
+            // lblOperacion
+            // 
+            lblOperacion.Font = new Font("Verdana", 36F, FontStyle.Bold);
+            lblOperacion.Location = new Point(37, 41);
+            lblOperacion.Name = "lblOperacion";
+            lblOperacion.Size = new Size(612, 75);
+            lblOperacion.TabIndex = 0;
+            lblOperacion.TextAlign = ContentAlignment.MiddleLeft;
+            lblOperacion.Click += lblOperacion_Click;
+            // 
+            // txtRespuesta
+            // 
+            txtRespuesta.Font = new Font("Verdana", 18F);
+            txtRespuesta.Location = new Point(655, 62);
+            txtRespuesta.Margin = new Padding(3, 2, 3, 2);
+            txtRespuesta.Name = "txtRespuesta";
+            txtRespuesta.Size = new Size(88, 37);
+            txtRespuesta.TabIndex = 1;
+            // 
+            // btnVerificar
+            // 
+            btnVerificar.BackColor = Color.LightGreen;
+            btnVerificar.Location = new Point(175, 165);
+            btnVerificar.Margin = new Padding(3, 2, 3, 2);
+            btnVerificar.Name = "btnVerificar";
+            btnVerificar.Size = new Size(131, 45);
+            btnVerificar.TabIndex = 2;
+            btnVerificar.Text = "Verificar";
+            btnVerificar.UseVisualStyleBackColor = false;
+            btnVerificar.Click += btnVerificar_Click;
+            // 
+            // btnNueva
+            // 
+            btnNueva.BackColor = Color.Khaki;
+            btnNueva.Location = new Point(332, 165);
+            btnNueva.Margin = new Padding(3, 2, 3, 2);
+            btnNueva.Name = "btnNueva";
+            btnNueva.Size = new Size(131, 45);
+            btnNueva.TabIndex = 3;
+            btnNueva.Text = "Nueva";
+            btnNueva.UseVisualStyleBackColor = false;
+            btnNueva.Click += btnNueva_Click;
+            // 
+            // lblResultado
+            // 
+            lblResultado.Font = new Font("Comic Sans MS", 26F, FontStyle.Bold);
+            lblResultado.Location = new Point(76, 289);
+            lblResultado.Name = "lblResultado";
+            lblResultado.Size = new Size(496, 60);
+            lblResultado.TabIndex = 5;
+            lblResultado.TextAlign = ContentAlignment.MiddleLeft;
+            // 
+            // picResultado
+            // 
+            picResultado.Location = new Point(591, 130);
+            picResultado.Margin = new Padding(3, 2, 3, 2);
+            picResultado.Name = "picResultado";
+            picResultado.Size = new Size(219, 150);
+            picResultado.SizeMode = PictureBoxSizeMode.Zoom;
+            picResultado.TabIndex = 6;
+            picResultado.TabStop = false;
+            picResultado.Visible = false;
+            // 
+            // Practica
+            // 
+            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.PeachPuff;
+            ClientSize = new Size(866, 376);
+            Controls.Add(lblOperacion);
+            Controls.Add(txtRespuesta);
+            Controls.Add(btnVerificar);
+            Controls.Add(btnNueva);
+            Controls.Add(btnVolver);
+            Controls.Add(lblResultado);
+            Controls.Add(picResultado);
+            FormBorderStyle = FormBorderStyle.FixedSingle;
+            Margin = new Padding(3, 2, 3, 2);
+            MaximizeBox = false;
+            Name = "Practica";
+            StartPosition = FormStartPosition.CenterScreen;
+            Text = "Practica de multiplicaciones";
+            Load += Practica_Load;
+            ((System.ComponentModel.ISupportInitialize)picResultado).EndInit();
+            ResumeLayout(false);
+            PerformLayout();
+        }
     }
 }
